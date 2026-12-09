@@ -62,4 +62,8 @@ Kohonen, T. (1982). Self-organized formation of topologically correct feature ma
 
 ## Integrantes
 
-Completar con los nombres del equipo.
+1.-Ramirez Gonzalez Yunuem Dessire
+2.-Corro Hernandez Damaris Yurai
+3.-Cruz Martinez Libni Itai
+4.-Martinez Lopez Isaac Gael
+5.- Reyes Reyes Guadalupe Arely
